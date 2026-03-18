@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlpineStay Services</title>
+  <style>
+    /* Reset simple */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; }
+
+    /* Menu de navigation */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: rgba(0,0,0,0.7);
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #4CAF50;
+    }
+
+    /* Header */
+    .header {
+      width: 100%;
+      height: 250px;
+      background-color: #0172f6;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+      position: relative;
+      margin-top: 50px;
+    }
+
+    /* Overlay */
+    .header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.3);
+      z-index: 1;
+    }
+
+    .header h1 {
+      position: relative;
+      z-index: 2;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .btn-reservation {
+      position: relative;
+      z-index: 2;
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: #ffffff;
+      color: #0172f6;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .btn-reservation:hover {
+      background-color: #e0e0e0;
+      transform: scale(1.05);
+    }
+
+    /* 🔘 Nouveau bouton */
+    .btn-locations {
+      position: relative;
+      z-index: 2;
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 24px;
+      background-color: transparent;
+      border: 2px solid white;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: all 0.3s, transform 0.2s;
+    }
+
+    .btn-locations:hover {
+      background-color: white;
+      color: #0172f6;
+      transform: scale(1.05);
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto;
+      scroll-margin-top: 60px;
+    }
+
+    section h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    section p {
+      margin-top: 15px;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    .about-image {
+      margin-top: 20px;
+      width: 100%;
+      max-width: 500px;
+      border-radius: 10px;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .header h1 {
+        font-size: 24px;
+      }
+      .btn-reservation, .btn-locations {
+        padding: 10px 20px;
+        font-size: 14px;
+      }
+      nav a {
+        margin: 0 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menu -->
+  <nav>
+    <a href="#services">Nos services</a>
+    <a href="#about">À propos de nous</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>Bienvenue chez AlpineStay Services</h1>
+    
+    <a href="reservation.html" class="btn-reservation">Réserver votre séjour</a>
+    
+    <!-- 🔘 Bouton ajouté ici -->
+    <a href="locations.html" class="btn-locations">Voir les locations</a>
+  </header>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Nos services</h2>
+    <p>Nous gérons le nettoyage complet de votre chalet pour que vous puissiez profiter d’un séjour tranquille.</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>À propos de nous</h2>
+    <p>
+      AlpineStay Services est spécialisé dans le nettoyage et l’entretien de chalets en montagne. 
+      Nous mettons l’accent sur la qualité, la confiance et la tranquillité de nos clients.
+    </p>
+
+    <img src="logo1.png" alt="Chalet en montagne" class="about-image">
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contactez-nous</h2>
+    <p>Email : luisa13.lds@gmail.com | Téléphone : +41792590127</p>
+  </section>
+
+</body>
+</html>
